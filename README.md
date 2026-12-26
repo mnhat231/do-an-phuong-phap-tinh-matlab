@@ -73,4 +73,4 @@ do-an-phuong-phap-tinh-matlab/
 | Đoàn Minh Nhật | Tích phân, giao diện |
 
 ## Ghi chú
-Đồ án có tham khảo các đồ án cùng môn về bố cục và cách đóng gói, và có sử dụng AI hỗ trợ lập trình.
+Đồ án có tham khảo các đồ án cùng môn về bố cục và cách đóng gói.
