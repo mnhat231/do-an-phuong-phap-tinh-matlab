@@ -23,11 +23,47 @@ Lớp: 24DTV_DKD3
 2. Mở folder dự án trong MATLAB (đã dùng R2026a).
 3. Gõ `DoAnPPT` trong Command Window.
 
-## Cấu trúc
-- `DoAnPPT.mlapp`: ứng dụng chính
-- `src/`: mã giao diện
-- `functions/`: thuật toán, chia theo tab
-- `dong_goi_mlapp.m`: script đóng gói `.mlapp` từ mã giao diện
+## Cấu trúc dự án
+```text
+do-an-phuong-phap-tinh-matlab/
+├── DoAnPPT.mlapp              # Ứng dụng chính
+├── dong_goi_mlapp.m           # Đóng gói mã giao diện thành .mlapp
+├── README.md
+├── src/
+│   └── DoAnPPT.m              # Mã giao diện
+└── functions/
+    ├── TimNghiem/
+    │   ├── giai_tab_nghiem.m  # Xử lý tab Tìm nghiệm
+    │   ├── chia_doi.m
+    │   ├── lap_don.m
+    │   └── newton_tt.m
+    ├── NoiSuy/
+    │   ├── giai_tab_noisuy.m
+    │   ├── ns_newton.m
+    │   └── ns_lagrange.m
+    ├── HoiQuy/
+    │   ├── giai_tab_hoiquy.m
+    │   ├── hq_tuyen_tinh.m
+    │   ├── hq_mu.m
+    │   ├── hq_mu_e.m
+    │   └── hq_logarit.m
+    ├── DaoHam/
+    │   ├── giai_tab_daoham.m
+    │   ├── dh_tien.m
+    │   ├── dh_lui.m
+    │   ├── dh_trung_tam.m
+    │   └── lay_nut.m          # Lấy giá trị tại nút dữ liệu
+    ├── TichPhan/
+    │   ├── giai_tab_tichphan.m
+    │   ├── tp_hinh_thang.m
+    │   ├── tp_simpson13.m
+    │   └── tp_simpson38.m
+    └── DungChung/             # Hàm dùng cho nhiều tab
+        ├── tao_ham.m          # Đổi chuỗi thành hàm số
+        ├── doc_mang.m         # Đọc dãy số
+        ├── doc_xy.m           # Đọc dữ liệu x, y
+        └── bao_loi.m          # Hiển thị lỗi
+```
 
 ## Thành viên
 | Họ và tên | Nhiệm vụ |
