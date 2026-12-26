@@ -66,11 +66,12 @@ do-an-phuong-phap-tinh-matlab/
 ```
 
 ## Thành viên
-| Họ và tên | Nhiệm vụ |
-|---|---|
-| Huỳnh Đức Thắng | Tìm nghiệm, đạo hàm |
-| Lương Chính Tông | Nội suy, hồi quy |
-| Đoàn Minh Nhật | Tích phân, giao diện |
+
+| STT | MSSV | Họ và tên | Nhiệm vụ |
+|:-:|:-:|---|---|
+| 1 | 24207104 | Huỳnh Đức Thắng | Tìm nghiệm, đạo hàm |
+| 2 | 24207045 | Lương Chính Tông | Nội suy, hồi quy |
+| 3 | 24207030 | Đoàn Minh Nhật | Tích phân, giao diện |
 
 ## Ghi chú
 Đồ án có tham khảo các đồ án cùng môn về bố cục và cách đóng gói.
