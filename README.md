@@ -29,7 +29,7 @@ do-an-phuong-phap-tinh-matlab/
 ├── DoAnPPT.mlapp              # Ứng dụng chính
 ├── README.md
 ├── src/
-│   └── DoAnPPT.m              # Mã giao diện
+│   └── DoAnPPT.m              
 └── functions/
     ├── TimNghiem/
     │   ├── giai_tab_nghiem.m  # Xử lý tab Tìm nghiệm
