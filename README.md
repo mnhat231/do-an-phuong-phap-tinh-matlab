@@ -27,7 +27,6 @@ Lớp: 24DTV_DKD3
 ```text
 do-an-phuong-phap-tinh-matlab/
 ├── DoAnPPT.mlapp              # Ứng dụng chính
-├── dong_goi_mlapp.m           # Đóng gói mã giao diện thành .mlapp
 ├── README.md
 ├── src/
 │   └── DoAnPPT.m              # Mã giao diện
